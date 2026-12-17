@@ -1,0 +1,126 @@
+DHANISH SAWAKHANDE — PORTFOLIO CONTENT
+======================================
+
+PROFILE
+-------
+Name: Dhanish Sawakhande
+Current Study: Second-Year Bachelor of Engineering student
+Branch: Computer Science & Engineering
+College: MIT Mumbai
+Location: Mumbai, India
+Email: dhanishsawakhande@gmail.com
+LinkedIn: https://www.linkedin.com/in/dhanish-sawakhande-b6b5ba378
+GitHub profile: https://github.com/dhanishsawakhande-blip
+
+ABOUT
+-----
+I’m Dhanish Sawakhande, a second-year Computer Science and Engineering student at MIT Mumbai. I enjoy learning how software works, strengthening my programming fundamentals and exploring ideas that can become useful solutions.
+
+I’m currently building my skills in Python, Java, C and front-end web technologies. I value teamwork, practical learning and steady progress, and I’m excited to take on opportunities that help me grow as a developer.
+
+EDUCATION
+---------
+1. MIT Mumbai
+   Bachelor of Engineering — Computer Science & Engineering
+   Second Year | 2025–Present
+
+2. PTVA's Sathaye College
+   Science Stream | Higher Secondary — Classes XI and XII
+   Academic years: 2023–24 and 2024–25
+
+3. RBK School
+   Class 10 — ICSE Board
+   Passed out: May 2023
+
+SKILLS
+------
+- Python — programming fundamentals
+- Java — object-oriented programming
+- C — programming fundamentals
+- HTML — web page structure
+- CSS — web styling and layouts
+- JavaScript — interactive web basics
+
+PROJECTS
+--------
+1. Smart Canteen Pre-order & Token Management System
+   Category: Java academic team project
+   Description: A student-focused canteen system concept that lets users place orders in advance and receive pickup tokens, aiming to reduce queues and waiting time.
+   Technologies/areas: Java, OOP, Database
+
+2. Hazard-Based Red Zone Identification
+   Category: SIH / GIS and risk mapping concept
+   Description: A solution concept to identify hazard-based red zones, assess carrying capacity and understand immediate relocation needs for vulnerable habitations.
+   Technologies/areas: GIS, Risk Assessment, Data
+
+3. REWEAR LOOP
+   Category: Entrepreneurship and sustainability concept
+   Description: A circular-fashion startup concept focused on giving clothes a longer life through reuse and more responsible consumption.
+   Areas: Business Model Canvas, Sustainability, Pitching
+
+4. Dhanish's MathLab
+   Category: Personal web project
+   Description: An interactive mathematics learning website designed to make maths more approachable. It includes a scientific calculator with expression parsing, trigonometric functions and DEG/RAD angle mode, calculation history, searchable maths topics, and learning sections for algebra, trigonometry, calculus and matrices.
+   Technologies: HTML, CSS, JavaScript
+   Local project path in portfolio package: mathlab/index.html
+
+5. Garage Parking Management System
+   Category: Java and database project
+   Description: A garage parking management application designed to manage parking slots, vehicle entry and exit, parking tickets and billing. The Java backend separates responsibilities into slot allocation, ticket, billing and data-access services, with MySQL connectivity through JDBC. A dashboard interface is also included.
+   Technologies: Java, MySQL, JDBC, HTML dashboard interface
+   GitHub repository: https://github.com/gargijadhav19/Garage-Parking-system
+
+   Repository review basis: public repository files include Main.java, Slot.java,
+   SlotAllocationService.java, SlotDAO.java, Ticket.java, TicketDAO.java,
+   TicketService.java, BillingService.java, DBConnection.java, DBTestMain.java
+   and a dashboard HTML file. BillingService calculates parking duration and
+   vehicle fees for cars and bikes. DBConnection uses MySQL JDBC.
+   Note: The repository is owned under the GitHub account gargijadhav19;
+   this portfolio entry links to the repository and does not claim sole authorship.
+
+LEADERSHIP
+----------
+Role: General Secretary
+Organization: Student Council, MIT Mumbai
+Period: September 2025–Present
+Description: Contributing to student representation, coordination and campus activities.
+
+CERTIFICATIONS
+--------------
+1. GenAI Powered Data Analytics Job Simulation
+   Issuer: Tata / Forage
+   Date: June 29, 2026
+   Topics: Exploratory data analysis, risk profiling, AI-based delinquency prediction and business reporting.
+
+2. Data Visualisation: Empowering Business with Effective Insights
+   Issuer: Tata / Forage
+   Date: July 3, 2026
+   Topics: Business scenarios, choosing visuals, creating visuals and communicating insights.
+
+3. Artificial Intelligence: Types of Artificial Intelligence
+   Issuer: Infosys Springboard
+   Date: July 6, 2026
+
+4. Phishing Attacks
+   Issuer: Edunet Foundation
+   Date: July 26, 2026
+
+5. Introduction to Python
+   Existing certificate listed in portfolio.
+
+6. Basics of Python
+   Existing certificate listed in portfolio.
+
+CONTACT
+-------
+Email: dhanishsawakhande@gmail.com
+LinkedIn: https://www.linkedin.com/in/dhanish-sawakhande-b6b5ba378
+GitHub: https://github.com/dhanishsawakhande-blip
+Location: Mumbai, India
+
+NOTES
+-----
+- The portfolio includes the profile image and certificate files in the assets folder.
+- The MathLab source is included in the mathlab folder.
+- The Garage Parking Management System repository is linked externally on GitHub.
+- Verify team contributions and project ownership wording before publishing.

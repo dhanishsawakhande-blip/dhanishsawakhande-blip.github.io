@@ -16,9 +16,9 @@ ALREADY PERSONALIZED
 - Headline: Second-Year CSE Student
 - Location: Mumbai, India
 - College: MIT Mumbai
-- Email: dhanishpss03@gmail.com
+- Email: dhanishsawakhande@gmail.com
 - GitHub: https://github.com/dhanishsawakhande-blip
-- LinkedIn: https://www.linkedin.com/in/dhanish-sawakhande-b6b5ba378/
+- LinkedIn: https://www.linkedin.com/in/dhanish-sawakhande-b6b5ba378
 - Skills: Python, Java, C, HTML, CSS, JavaScript
 - Projects: Smart Canteen, SIH hazard-based red zone concept, REWEAR LOOP
 - Courses: Introduction to Python, Basics of Python
@@ -36,3 +36,39 @@ Google Fonts are loaded from the internet; the site otherwise works as static fi
 
 LEADERSHIP EXPERIENCE
 - General Secretary, Student Council, MIT Mumbai — September 2025 to Present.
+
+NEW ASSETS
+- assets/images/dhanish-profile.webp: profile photo.
+- assets/certificates/: four newly added certificate PDFs.
+
+FOLLOW-UP DETAILS NEEDED
+- Junior college name, stream and attendance years.
+- School name and SSC completion year.
+- Clarification on the requested “Dhanish mathlab” section.
+
+
+EDUCATION DETAILS
+- Bachelor of Engineering, Computer Science & Engineering — MIT Mumbai (current)
+- PTVA's Sathaye College — Science Stream, Classes XI–XII (2023–24 and 2024–25)
+- RBK School — passed out May 2023
+
+CONTACT
+- Email: dhanishsawakhande@gmail.com
+- LinkedIn: https://www.linkedin.com/in/dhanish-sawakhande-b6b5ba378
+
+The four newly supplied certificates and profile photograph are stored in the assets folder.
+
+
+MATHLAB PROJECT
+Dhanish's MathLab is included in the /mathlab folder.
+Open student-portfolio/mathlab/index.html in a browser to run it.
+Source files included: index.html, styling.css, script.js.
+Features reflected in the portfolio description: scientific calculator,
+DEG/RAD angle mode, calculation history, searchable maths topics,
+and learning sections for algebra, trigonometry, calculus and matrices.
+
+
+GARAGE PARKING MANAGEMENT SYSTEM
+A portfolio card links to the public GitHub repository:
+https://github.com/gargijadhav19/Garage-Parking-system
+The project uses Java, MySQL and JDBC. See PORTFOLIO_CONTENT.txt for the full portfolio text.

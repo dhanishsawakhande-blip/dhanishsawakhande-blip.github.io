@@ -2,3 +2,23 @@
 @media(max-width:900px){.nav-links{gap:13px}.nav-links a{font-size:.74rem}.nav-cta{display:none}.hero{gap:15px}.hero h1{font-size:4rem}.projects-grid{grid-template-columns:1fr 1fr}.project-card:last-child{grid-column:1/-1;min-height:390px}.about-layout{gap:35px}.contact-layout{gap:45px}}
 @media(max-width:680px){.wrap{width:min(100% - 34px,540px)}.nav{height:68px}.menu-toggle{display:block;order:3}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 24px 22px;background:#100d1b;border-bottom:1px solid #342b46;flex-direction:column;align-items:flex-start;gap:15px}.nav-links.open{display:flex}.nav-links a{font-size:.9rem}.hero{grid-template-columns:1fr;padding-block:75px 60px;gap:20px}.hero h1{font-size:clamp(3.2rem,13vw,4.3rem);letter-spacing:-3px}.hero-art{height:370px;grid-row:1}.profile-card{width:235px;height:285px}.profile-initials{font-size:6rem}.chip-one{left:0;top:60px}.chip-two{right:0;bottom:48px}.section{padding-block:75px}.about-layout{grid-template-columns:1fr;gap:20px}.education-card{grid-template-columns:48px 1fr;padding:20px;gap:15px}.edu-icon{width:45px;height:45px}.edu-badge{grid-column:2;justify-self:start}.skills-grid{grid-template-columns:1fr 1fr;gap:10px}.skill-card{padding:17px}.projects-grid{grid-template-columns:1fr}.project-card,.project-card:last-child{grid-column:auto;min-height:0}.project-foot{padding-top:20px}.cert-grid{grid-template-columns:1fr}.contact-layout{grid-template-columns:1fr;gap:38px}.footer{padding-block:23px;flex-wrap:wrap}.footer p{order:3;width:100%}}
 @media(max-width:390px){.skills-grid{grid-template-columns:1fr}.hero-foot{gap:10px;flex-direction:column}.contact-list>a,.location-row{grid-template-columns:75px 1fr 15px}.contact-list strong{font-size:.78rem}}
+
+/* Portfolio updates: profile photo, social links and certificate links */
+.photo-card{overflow:hidden;padding:0 0 17px;height:370px;display:flex;flex-direction:column;justify-content:flex-end}
+.profile-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:inherit;z-index:0}
+.photo-card:after{content:"";position:absolute;inset:48% 0 0;background:linear-gradient(transparent,rgba(10,8,18,.96));z-index:0}
+.photo-card .profile-caption,.photo-card .profile-sub{position:relative;z-index:1;padding-inline:20px}
+.photo-card .profile-caption{margin-top:auto}
+.hero-social{display:flex;gap:18px;margin-top:20px}.hero-social a,.cert-link{font-size:.78rem;color:#c4b5fd;font-weight:700}.hero-social a:hover,.cert-link:hover{color:#fff}
+.cert-card{align-items:flex-start}.cert-card>div:nth-child(2){flex:1}.cert-link{display:inline-block;margin-top:12px}.cert-card h3{line-height:1.35}.previous-education{margin-top:14px}
+@media(max-width:680px){.photo-card{height:330px}.profile-photo{object-position:center 30%}.hero-social{margin-top:14px}}
+
+/* MathLab portfolio project */
+.art-mathlab{background:radial-gradient(circle at 70% 25%,#9b6cff66,transparent 42%),linear-gradient(135deg,#211633,#11101d);color:#d5baff}
+.mathlab-link{display:inline-block;text-decoration:none;color:#c4b5fd;font-weight:700}
+.mathlab-link:hover{color:#fff;text-decoration:underline}
+
+/* Garage Parking Management System project */
+.art-garage{background:radial-gradient(circle at 70% 25%,#58c6b866,transparent 42%),linear-gradient(135deg,#102b2a,#11101d);color:#b5f4e8}
+.garage-link{display:inline-block;text-decoration:none;color:#c4b5fd;font-weight:700}
+.garage-link:hover{color:#fff;text-decoration:underline}

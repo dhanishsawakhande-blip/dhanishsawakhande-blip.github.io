@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dhanish's MathLab | Smart Maths Learning</title>
+
+    <meta name="description" content="Explore mathematics, solve equations, use scientific calculators and learn maths with Dhanish's MathLab.">
+
+    <link rel="stylesheet" href="styling.css">
+</head>
+
+<body>
+
+<div id="container">
+
+    <!-- HEADER -->
+    <header id="header">
+
+        <div id="brand">
+            <h1><a href="#home">Dhanish's MathLab.</a></h1>
+            <p class="tagline">Understand Mathematics. Solve Anything.</p>
+        </div>
+
+        <div id="searchBox">
+            <form id="searchForm">
+                <input type="search"
+                       class="text"
+                       id="topicSearch"
+                       placeholder="Search maths topics...">
+
+                <button type="submit" class="submit">
+                    Search
+                </button>
+            </form>
+        </div>
+
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav id="menu">
+        <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#calculator">Calculator</a></li>
+            <li><a href="#topics">Math Topics</a></li>
+            <li><a href="#tools">Math Tools</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section id="home">
+
+            <div id="introduction">
+
+                <p class="eyebrow">WELCOME TO YOUR SMART MATHS SPACE</p>
+
+                <h3>Mathematics Made Simple, Smart & Interactive.</h3>
+
+                <p>
+                    Welcome to Dhanish's MathLab! Explore mathematics,
+                    solve challenging problems, understand concepts
+                    and improve your problem-solving skills.
+                    From basic calculations to advanced mathematics,
+                    everything starts here.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#calculator" class="primary-btn">
+                        Try Calculator →
+                    </a>
+
+                    <a href="#topics" class="secondary-btn">
+                        Explore Topics
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- QUICK STATS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>01</h3>
+                <p>Scientific Calculator</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>02</h3>
+                <p>Algebra & Equations</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>03</h3>
+                <p>Advanced Mathematics</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>04</h3>
+                <p>Interactive Learning</p>
+            </div>
+
+        </section>
+
+        <!-- SCIENTIFIC CALCULATOR -->
+        <section id="calculator" class="main-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">CALCULATE SMARTER</p>
+                <h2>Scientific Calculator</h2>
+                <p>
+                    Perform mathematical calculations with
+                    an easy-to-use calculator.
+                </p>
+            </div>
+
+            <div class="calculator-card">
+
+                <div class="calculator-display">
+                    <input type="text"
+                           id="calcDisplay"
+                           placeholder="Enter an expression..."
+                           autocomplete="off">
+
+                    <div id="calcResult" aria-live="polite">
+                        Your result will appear here
+                    </div>
+                </div>
+
+                <div class="calculator-buttons">
+
+                    <button data-value="sin(">sin</button>
+                    <button data-value="cos(">cos</button>
+                    <button data-value="tan(">tan</button>
+                    <button data-value="log(">log</button>
+                    <button data-value="sqrt(">√</button>
+
+                    <button data-value="7">7</button>
+                    <button data-value="8">8</button>
+                    <button data-value="9">9</button>
+                    <button data-value="/">÷</button>
+                    <button data-value="(">(</button>
+
+                    <button data-value="4">4</button>
+                    <button data-value="5">5</button>
+                    <button data-value="6">6</button>
+                    <button data-value="*">×</button>
+                    <button data-value=")">)</button>
+
+                    <button data-value="1">1</button>
+                    <button data-value="2">2</button>
+                    <button data-value="3">3</button>
+                    <button data-value="-">−</button>
+                    <button data-value="^">xʸ</button>
+
+                    <button data-value="0">0</button>
+                    <button data-value=".">.</button>
+                    <button data-value="pi">π</button>
+                    <button data-value="+">+</button>
+                    <button data-action="delete">DEL</button>
+
+                    <button data-action="clear" class="clear-btn">
+                        CLEAR
+                    </button>
+
+                    <button data-action="calculate" class="equals-btn">
+                        = CALCULATE
+                    </button>
+
+                </div>
+
+                <p class="calculator-note">
+                    Tip: Use brackets to organize complex expressions.
+                    Trigonometric angle mode will be configured in the calculator.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- MATH TOPICS -->
+        <section id="topics" class="main-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">LEARN AND EXPLORE</p>
+                <h2>Explore Mathematics</h2>
+                <p>
+                    Choose a subject and strengthen your mathematical skills.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="card">
+                    <div class="card-icon">∑</div>
+                    <h3>Algebra</h3>
+                    <p>
+                        Equations, expressions, polynomials,
+                        inequalities and quadratic equations.
+                    </p>
+                    <a href="#tools">Explore →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">π</div>
+                    <h3>Trigonometry</h3>
+                    <p>
+                        Sine, cosine, tangent, identities
+                        and trigonometric equations.
+                    </p>
+                    <a href="#tools">Explore →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">∫</div>
+                    <h3>Calculus</h3>
+                    <p>
+                        Limits, differentiation,
+                        integration and applications.
+                    </p>
+                    <a href="#tools">Explore →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">[ ]</div>
+                    <h3>Matrices</h3>
+                    <p>
+                        Matrix operations, determinants,
+                        inverses and systems of equations.
+                    </p>
+                    <a href="#tools">Explore →</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ADVANCED TOOLS -->
+        <section id="tools" class="main-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">POWERFUL MATH UTILITIES</p>
+                <h2>Advanced Maths Tools</h2>
+                <p>
+                    A collection of tools for solving more complex problems.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="card">
+                    <div class="card-icon">ƒ(x)</div>
+                    <h3>Equation Solver</h3>
+                    <p>
+                        Solve linear, quadratic and simultaneous equations.
+                    </p>
+                    <span class="tool-status">Coming soon</span>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">📈</div>
+                    <h3>Graph Plotter</h3>
+                    <p>
+                        Visualize mathematical functions and their graphs.
+                    </p>
+                    <span class="tool-status">Coming soon</span>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">∂</div>
+                    <h3>Calculus Solver</h3>
+                    <p>
+                        Work with derivatives, integrals and limits.
+                    </p>
+                    <span class="tool-status">Coming soon</span>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">101</div>
+                    <h3>Number Converter</h3>
+                    <p>
+                        Convert binary, decimal, octal and hexadecimal.
+                    </p>
+                    <span class="tool-status">Coming soon</span>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="main-section">
+
+            <div class="about-card">
+
+                <p class="eyebrow">THE CREATOR</p>
+
+                <h2>About Dhanish's MathLab</h2>
+
+                <p>
+                    Dhanish's MathLab is a mathematics learning
+                    and problem-solving project developed by
+                    Dhanish Sawakhande, a Computer Science
+                    Engineering student.
+                </p>
+
+                <p>
+                    The goal is to make mathematics more accessible
+                    through interactive tools, simple explanations
+                    and practical problem-solving features.
+                </p>
+
+                <p class="creator-name">
+                    Designed & Developed by Dhanish Sawakhande
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © 2026 Dhanish's MathLab.
+            Built with curiosity and code.
+        </p>
+
+        <p>
+            A project by Dhanish Sawakhande | Computer Science Engineering
+        </p>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<script src="./script.js" defer></script>
+</body>
+</html>
