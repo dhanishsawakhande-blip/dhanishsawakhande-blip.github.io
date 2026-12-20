@@ -78,6 +78,10 @@ PROJECTS
    Note: The repository is owned under the GitHub account gargijadhav19;
    this portfolio entry links to the repository and does not claim sole authorship.
 
+6. FinAssist – Financial Analysis Chatbot
+   Independent Python project; Microsoft, Tesla and Apple (2023–2025); five queries; 9/9 automated tests passed.
+   GitHub: https://github.com/dhanishsawakhande-blip/FinAssist
+
 LEADERSHIP
 ----------
 Role: General Secretary
@@ -110,6 +114,11 @@ CERTIFICATIONS
 
 6. Basics of Python
    Existing certificate listed in portfolio.
+
+7. GenAI Job Simulation
+   Issuer: BCG X / Forage
+   Date: December 17, 2026
+   Topics: Data extraction and initial analysis; developing an AI-powered financial chatbot.
 
 CONTACT
 -------
